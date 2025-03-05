@@ -1,23 +1,16 @@
-# Table of Contents
-- [Important Things to Know](#important-things-to-know)
-- [CreateDBParser](#createdbparser)
-- [EasyClusterParser](#easyclusterparser)
-- [SearchParser](#searchparser)
-- [EasySearchParser](#easysearchparser)
-
 # Important Things to Know
 
 - You obtain a parser object when using the `pymmseqs.commands` module to execute a command.
-- Pro users can pass the [`pymmseqs.config`](./config.md) object to the parser after execution to leverage additional features of `pymmseqs.parsers`.
+- Pro users can pass the `pymmseqs.config` object to the parser after execution to leverage additional features of `pymmseqs.parsers`.
 - Refer to the sections below for detailed instructions on how to use parser objects effectively.
 
 ---
 
-# CreateDBParser
+# [CreateDBParser](https://github.com/heispv/pymmseqs/blob/master/pymmseqs/parsers/createdb_parser.py)
 This parser processes the output of the MMseqs2 `createdb` command.
 
 ## For Normal Users
-When using the `pymmseqs.commands.createdb` command, you receive a `CreateDBParser` object.
+When using the `createdb` from `pymmseqs.commands`, you receive a `CreateDBParser` object.
 
 Example:
 ```python
@@ -57,11 +50,13 @@ createdb_parser = CreateDBParser(createdb_config)
 print(createdb_parser.get_path())
 ```
 
-**Want to know what happens when you run `config.run()`?** Check out the [`pymmseqs.config`](./config.md) module for details.
+**Want to know what happens when you run `config.run()`?**
+
+Check out the [`pymmseqs.config`](../pymmseqs.config) module for details.
 
 ---
 
-# EasyClusterParser
+# [EasyClusterParser](https://github.com/heispv/pymmseqs/blob/master/pymmseqs/parsers/easy_cluster_parser.py)
 The `EasyClusterParser` provides several methods for handling clustering results:
 
 ## Methods:
@@ -166,7 +161,7 @@ for cluster in cluster_gen:
 
 ---
 
-# SearchParser
+# [SearchParser](https://github.com/heispv/pymmseqs/blob/master/pymmseqs/parsers/search_parser.py)
 The `SearchParser` processes the output of the MMseqs2 `search` command, which performs sequence similarity searches between a query database and a target database.
 
 ## Methods:
@@ -262,7 +257,7 @@ print(f"Found {len(high_quality_hits)} high-quality alignments")
 
 ---
 
-# EasySearchParser
+# [EasySearchParser](https://github.com/heispv/pymmseqs/blob/master/pymmseqs/parsers/easy_search_parser.py)
 One of the main differences between the `EasySearchParser` and the `SearchParser` is that the `EasySearchParser` also accepts the inputs as a fasta files, but in the case of the `SearchParser` you need to pass the database paths.
 
 * When we are running the `easy_search` command it will run a `EasySearchConfig` under the hood, with the `format_mode` set to 4. So, we get a .tsv file as output with headers which can be later parsed by the `EasySearchParser`.
