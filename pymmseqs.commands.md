@@ -39,7 +39,7 @@ Methods:
 
 ---
 
-# easy_cluster
+# [easy_cluster](https://github.com/heispv/pymmseqs/blob/master/pymmseqs/commands/easy_cluster.py)
 Wrapper around the mmseqs easy-cluster command.
 
 ```python
@@ -72,7 +72,7 @@ Methods:
 
 ---
 
-# search
+# [search](https://github.com/heispv/pymmseqs/blob/master/pymmseqs/commands/search.py)
 Wrapper around the mmseqs search command.
 
 ```python
@@ -111,7 +111,7 @@ Methods:
 
 ---
 
-# easy_search
+# [easy_search](https://github.com/heispv/pymmseqs/blob/master/pymmseqs/commands/easy_search.py)
 Wrapper around the mmseqs easy-search command.
 
 ```python
