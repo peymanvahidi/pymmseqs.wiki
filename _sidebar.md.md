@@ -1,3 +1,3 @@
-- [[Home|Home.md]]
-- [[Commands Reference|Commands.md]]
-- [[Parsers Reference|Parsers.md]]
+- [[Home|Home]]
+- [[Commands Reference|Commands]]
+- [[Parsers Reference|Parsers]]
