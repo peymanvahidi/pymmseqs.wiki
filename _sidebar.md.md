@@ -1,3 +1,7 @@
 - [[Home|Home]]
-- [[Commands Module|pymmseqs.commands]]
+- [[Commands (pymmseqs.commands)|pymmseqs.commands]]
+  - [[createdb|https://github.com/heispv/pymmseqs/wiki/pymmseqs.commands#createdb]]
+  - [[easy_cluster|https://github.com/heispv/pymmseqs/wiki/pymmseqs.commands#easy_cluster]]
+  - [[search|https://github.com/heispv/pymmseqs/wiki/pymmseqs.commands#search]]
+  - [[easy_search|https://github.com/heispv/pymmseqs/wiki/pymmseqs.commands#easy_search]]
 - [[Parsers Module|pymmseqs.parsers]]
