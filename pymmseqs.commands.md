@@ -1,17 +1,4 @@
-# pymmseqs.commands
-This module provides a Python wrapper around the MMseqs2 command-line tools with only the most commonly used parameters.
-
-
-## Table of Contents
-- [Important Things to Know](#important-things-to-know)
-- [createdb](#createdb)
-- [easy_cluster](#easy_cluster)
-- [search](#search)
-- [easy_search](#easy_search)
-
----
-
-## Important Things to Know
+# Important Things to Know
 - The paths are relative to the parent directory of the python script it is called from.
 - You have the ability to adjust commonly used parameters for each command, while others default to their corresponding MMseqs2 command settings. For more extensive customization, refer to the [pymmseqs.config](./config.md) module to access and modify the full range of parameters available.
 - After executing a command, you will see the following output in your terminal, which indicates that the command has been executed successfully.
@@ -25,7 +12,7 @@ This module provides a Python wrapper around the MMseqs2 command-line tools with
 
 ---
 
-## createdb
+# createdb
 Wrapper around the `mmseqs createdb` command.
 
 ```python
@@ -52,7 +39,7 @@ Methods:
 
 ---
 
-## easy_cluster
+# easy_cluster
 Wrapper around the mmseqs easy-cluster command.
 
 ```python
@@ -85,7 +72,7 @@ Methods:
 
 ---
 
-## search
+# search
 Wrapper around the mmseqs search command.
 
 ```python
@@ -124,7 +111,7 @@ Methods:
 
 ---
 
-## easy_search
+# easy_search
 Wrapper around the mmseqs easy-search command.
 
 ```python
