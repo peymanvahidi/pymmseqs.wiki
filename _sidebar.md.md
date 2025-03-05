@@ -1,3 +1,3 @@
 - [[Home|Home]]
-- [[Commands Module|Commands]]
-- [[Parsers Module|Parsers]]
+- [[Commands Module|pymmseqs.commands]]
+- [[Parsers Module|pymmseqs.parsers]]
