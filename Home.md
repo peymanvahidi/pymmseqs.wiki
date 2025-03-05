@@ -4,14 +4,13 @@ Welcome to the documentation for **pymmseqs**, a Python wrapper around the [MMse
 
 ## Getting Started
 
-- [Installation](Installation) *(Create this page separately if needed)*
-- [Quick Start](Quick-Start) *(Create this page separately if needed)*
+- [Installation](Installation)
 
 ## Core Modules
 
-- [Running MMseqs2 Commands](Running-MMseqs2-Commands)
-- [Parsing MMseqs2 Output](Parsing-MMseqs2-Output)
-- [Advanced Configuration](Advanced-Configuration) *(Link to a config page if created)*
+- [Commands Module](Commands) (For easier use of the wrapper - most used parameters available)
+- [Parsers Module](Parsers) (To parse the outputs to python objects)
+- [Configs Module](Configs) (If you want to access to all the parameters available)
 
 ## Examples
 
