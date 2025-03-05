@@ -14,4 +14,4 @@ Welcome to the documentation for **PyMMseqs**, a Python wrapper around the [MMse
 
 ## Examples
 
-- See example scripts in the [repository's examples directory](https://github.com/user/repo/tree/main/examples) *(Replace `user/repo` with the actual repository path)*.
+- See example scripts in the [repository's examples directory](https://github.com/heispv/pymmseqs/tree/master/examples)
