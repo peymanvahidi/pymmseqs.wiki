@@ -8,9 +8,9 @@ Welcome to the documentation for **PyMMseqs**, a Python wrapper around the [MMse
 
 ## Core Modules
 
-- [Commands Module](Commands) (For easier use of the wrapper - most used parameters available)
-- [Parsers Module](Parsers) (To parse the outputs to python objects)
-- [Configs Module](Configs) (If you want to access to all the parameters available)
+- [Commands Module](pymmseqs.commands) (For easier use of the wrapper - most used parameters available)
+- [Parsers Module](pymmseqs.parsers) (To parse the outputs to python objects)
+- [Configs Module](pymmseqs.configs) (If you want to access to all the parameters available)
 
 ## Examples
 
