@@ -141,4 +141,3 @@ Methods:
 - `to_path()`: Get the paths to the search output files.
 
 [See an example](../examples/commands_module/easy_search_ex.py)
-
