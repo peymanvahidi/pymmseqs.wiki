@@ -12,7 +12,7 @@
 
 ---
 
-# createdb
+# [createdb](https://github.com/heispv/pymmseqs/blob/master/pymmseqs/commands/createdb.py)
 Wrapper around the `mmseqs createdb` command.
 
 ```python
