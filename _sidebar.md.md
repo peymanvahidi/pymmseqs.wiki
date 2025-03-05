@@ -4,7 +4,7 @@
   - [[easy_cluster|pymmseqs.commands#easy_cluster]]
   - [[search|pymmseqs.commands#search]]
   - [[easy_search|pymmseqs.commands#easy_search]]
-- [[Parsers Module|pymmseqs.parsers]]
+- [[Parsers (pymmseqs.parsers)|pymmseqs.parsers]]
   - [[CreateDBParser|pymmseqs.parsers#createdbparser]]
   - [[EasyCluster|pymmseqs.parsers#easycluster]]
   - [[SearchParser|pymmseqs.parsers#searchparser]]
