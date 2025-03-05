@@ -1,3 +1,3 @@
 - [[Home|Home]]
-- [[Commands Reference|Commands]]
-- [[Parsers Reference|Parsers]]
+- [[Commands Module|Commands]]
+- [[Parsers Module|Parsers]]
