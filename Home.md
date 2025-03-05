@@ -1,6 +1,6 @@
-# pymmseqs Documentation
+# PyMMseqs Documentation
 
-Welcome to the documentation for **pymmseqs**, a Python wrapper around the [MMseqs2](https://github.com/soedinglab/MMseqs2) command-line tools. This library simplifies sequence similarity searches and clustering by providing an intuitive Python interface.
+Welcome to the documentation for **PyMMseqs**, a Python wrapper around the [MMseqs2](https://github.com/soedinglab/MMseqs2) command-line tools. This library simplifies sequence similarity searches and clustering by providing an intuitive Python interface.
 
 ## Getting Started
 
