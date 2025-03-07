@@ -9,4 +9,4 @@
   - [[EasyCluster|pymmseqs.parsers#easycluster]]
   - [[SearchParser|pymmseqs.parsers#searchparser]]
   - [[EasySearchParser|pymmseqs.parsers#easysearchparser]]
-- [[Config (pymmseqs.config)|pymmseqs.config]]
+- [[Config (pymmseqs.config)|pymmseqs.configs]]
