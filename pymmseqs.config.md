@@ -1,17 +1,12 @@
-# pymmseqs.config
-This module provides configuration classes for MMseqs2 commands, allowing advanced customization of parameters and execution options.
-
----
-
-## Important Things to Know
+# Important Things to Know
 By using the `Config` class, you can use all the parameters of the MMseqs2 commands.
 
-### Parameter Naming Convention
+## Parameter Naming Convention
 When using the configuration classes, MMseqs2 command parameters are converted from hyphenated format to underscore format:
 - MMseqs2 parameter: `--min-seq-id`
 - Python parameter: `min_seq_id`
 
-### Path Resolution
+## Path Resolution
 All file paths are automatically resolved relative to the directory of the calling script, unless absolute paths are provided.
 
 If you want to run the following command:
